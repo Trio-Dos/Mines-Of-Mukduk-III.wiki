@@ -5,7 +5,10 @@ Mines of Mukduk will be a singleplayer action-RPG videogame with focus on roguel
 ### Gameplay Elements
 Mines of Mukduk will heavily feature upon randomized aspects that are present in each run in order to make each run a learning experience for the player. For example, potions will have descriptions attributed to them which stay the same in each run, i.e. "A star shaped bottle filled with blue liquid" could be a health potion in one run, but something entirely different in another. It is up to the player to figure out what each item does in each run.
 
-The game's overland travel will feature a hexagonal map in which the player will traverse to various dungeons and encounters while they attempt to find equipment and loot. 
+#### Turn Based Overland Travel
+The game's overland travel will feature a hexagonal map in which the player will traverse to various dungeons and encounters while they attempt to find equipment and loot.
+
+#### Realtime Overland Travel
 
 ### Visuals
 Mines of Mukduk will feature a 2D top-down isometric sprite graphics overworld with a faux 3D environment created with 2D sprite boxes for dungeon sequences ala DOOM.
