@@ -8,7 +8,8 @@ Mines of Mukduk will heavily feature upon randomized aspects that are present in
 #### Turn Based Overland Travel
 The game's overland travel will feature a hexagonal map in which the player will traverse to various dungeons and encounters while they attempt to find equipment and loot.
 
-#### Realtime Overland Travel
+#### Realtime Interconnected Travel
+Realtime Interconnected Travel will consist of the player spawning in a starting hub in which they can travel to specific dungeons. The dungeons will be unlocked through story elements or inter-dungeon interaction. The main hub can be returned to from designated locations within the dungeon.
 
 ### Visuals
 Mines of Mukduk will feature a 2D top-down isometric sprite graphics overworld with a faux 3D environment created with 2D sprite boxes for dungeon sequences ala DOOM.
