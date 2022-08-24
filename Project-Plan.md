@@ -12,3 +12,22 @@ Certain gameplay aspects are still needed to be decided
 Mines of Mukduk will feature 2d sprite graphics, however the manner of which they are presented are still to be decided.
 - Top Down 2D
 - 3D environment with 2D sprites as boxes, i.e. DOOM
+
+### Map(s) Design
+
+
+### Story Line
+
+
+### Todo List
+
+1. game icon
+2. main menu
+3. ...
+
+### Open Questions
+
+- Characters?
+- User profile?
+- ...
+
