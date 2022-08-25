@@ -10,4 +10,5 @@
 - Tessellating Stone Cave Walls
 - Stone Cave Floor
 - Dirt Floor
-- Water Texture with various frames for repeating animation
+- Water Texture
+  - Several frames to repeat through for animation
