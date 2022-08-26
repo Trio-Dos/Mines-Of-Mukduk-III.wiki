@@ -1,6 +1,6 @@
 # Mines of Mukduk
 
-Mines of Mukduk will be a singleplayer action-RPG videogame with focus on roguelike elements, wherein each playthrough is different from the one before based upon randomized elements present in each concurrent run.
+Mines of Mukduk will be a singleplayer action-RPG videogame with focus on roguelike elements, wherein each playthrough is different from the one before based upon randomized elements present in each concurrent run. The player will be in an open world akin to Dark Souls, except tied to only one life. There will be various biomes for which the player can explore, each with their own challenges and enemies to be encountered.
 
 ### Gameplay Elements
 Mines of Mukduk will heavily feature upon randomized aspects that are present in each run in order to make each run a learning experience for the player. For example, potions will have descriptions attributed to them which stay the same in each run, i.e. "A star shaped bottle filled with blue liquid" could be a health potion in one run, but something entirely different in another. It is up to the player to figure out what each item does in each run.
