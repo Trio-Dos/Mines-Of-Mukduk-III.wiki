@@ -15,10 +15,15 @@ Realtime Interconnected Travel will consist of the player spawning in a starting
 Mines of Mukduk will feature a 2D top-down isometric sprite graphics overworld with a faux 3D environment created with 2D sprite boxes for dungeon sequences ala DOOM.
 
 ### Map(s) Design
+The map will be a large interconnected world with various biomes, traps, and monsters within it. The player will need to make their way
+
+#### Biomes
+Each biome is a contained environment connected by a similar theme, i.e. 'Ice Caves,' 'Lava Caves,' 'Jungle.' Biomes have their own respective challenges.
 
 
 ### Story Line
 
+### Player Challenges
 
 ### Todo List
 
@@ -34,5 +39,9 @@ Mines of Mukduk will feature a 2D top-down isometric sprite graphics overworld w
   - Character classes or baseline stats
   - Level up/experience or equipment only
 - User profile?
+- Enemies
+  - Have precreated enemies or have a list of modifiers from which random enemies can be created from
+- Prevent player from staying in one area for too long
+  - High level monster to force them to continue moving
 - ...
 
