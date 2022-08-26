@@ -14,9 +14,24 @@ The game's overland travel will feature a hexagonal map in which the player will
 ### Realtime Interconnected Travel
 Realtime Interconnected Travel will consist of the player spawning in a starting hub in which they can travel to specific dungeons. The dungeons will be unlocked through story elements or inter-dungeon interaction. The main hub can be returned to from designated locations within the dungeon.
 
+### Player Skills
+- Alchemy(?)
+- Stealth
+- Various Combat Skills
+  - Magic(?)
+
+### Player Stats
+- Health
+- Stamina
+- Mana
+- Carry Weight (Possibly substat of stamina?)
+- Armor Rating (Damage resistance reducing incoming dmg)
+
+### Combat
+Combat will be real time first person with the ability to pause to access inventory.
 
 ## Visuals
-Mines of Mukduk will feature a 2D top-down isometric sprite graphics overworld with a faux 3D environment created with 2D sprite boxes for dungeon sequences ala DOOM.
+Mines of Mukduk will feature a large faux 3D environment created with 2D sprite boxes for dungeon sequences ala DOOM. Items in the environment will be loosely modeled and skinned with sprites or rotating player-facing 2D textures.
 
 
 ## Map(s) Design
@@ -32,6 +47,9 @@ Each biome is a contained environment connected by a similar theme, i.e. 'Ice Ca
     - Rats
     - Skeletons
     - Other Prisoners
+  - Environmental Decoration:
+    - Rocks
+    - Dead Prisoners
 - Water Caves(?)
 - Jungle
 
