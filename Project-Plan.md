@@ -53,6 +53,12 @@ Each biome is a contained environment connected by a similar theme, i.e. 'Ice Ca
 - Water Caves(?)
 - Jungle
 
+### Environmental Challenges
+
+- Darkness(?)
+  - Need for a source of light/touch, mitigated in certain biomes
+- Traps
+
 ## Story Line
 "You are a prisoner condemned to die. For the punishment of your crimes, you have been sent down into the Mines of Mukduk, to fight until you die."
 
