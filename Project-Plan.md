@@ -79,7 +79,8 @@ Each biome is a contained environment connected by a similar theme, i.e. 'Ice Ca
   - Perhaps soft-goal of escaping the mines and returning to the surface
 - Characters
   - Allow custom characters or a preset starter
-  - Character classes or baseline stats
+    - Preset characters with base attributes which can be allocated
+    - Traits can be purchased i.e. Project Zomboid, where positive perks can make certain aspects easier, but cost more
   - Level up/experience or equipment only
 - User profile?
 - Enemies
